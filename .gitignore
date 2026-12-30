@@ -1,0 +1,9 @@
+# rendered SQL contains your real project name
+build/
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+# never commit real survey exports
+data/*real*
+data/*export*

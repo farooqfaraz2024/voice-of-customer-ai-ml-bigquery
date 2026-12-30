@@ -1,0 +1,14 @@
+pain_point_id,pain_point,category,description
+PP001,eSIM activation problems,Account and ID,"QR code fails, activation pending, or shop visit needed."
+PP002,App crashing or freezing,App and login,"The app closes, freezes or hangs during a task."
+PP003,Verification code not received,App and login,"OTP or login code missing, late or expired."
+PP004,Unexpected charges on the bill,Billing and charges,Bill higher than the plan price or charges the customer did not expect.
+PP005,Hard to cancel a contract or service,Contracts and cancellation,"No way to cancel in the app, or sent to a shop to cancel."
+PP006,Cannot reach customer support,Customer support,"Long waits, unanswered calls, chats or e-mails."
+PP007,Complaint not resolved,Customer support,"Ticket open for long, closed unsolved, or problem reported repeatedly."
+PP008,Slow or unstable internet,Network and internet,"Low speed, disconnections or no coverage."
+PP009,Payment failed or declined,Payments and refunds,"Card or wallet payment fails, sometimes after money is taken."
+PP010,Recharge not added to balance,Payments and refunds,Successful recharge but the credit does not appear.
+PP011,Plan changes or unwanted renewals,Plans and offers,"Cannot change plan, or plan changed or renewed without consent."
+PP012,Purchased add-on not activated,Plans and offers,Data or bundle bought but not active or missing.
+PP013,Prices and terms not clear,Pricing,"Prices, terms or offers hard to understand or compare."
